@@ -1,0 +1,3 @@
+{% extends "consultancy/base.html" %}
+{% block heading %}Job vacancies{% endblock %}
+{% block content %}<div class="d-flex justify-content-end mb-3"><a class="btn btn-primary" href="{% url 'vacancy_add' %}">+ Add vacancy</a></div><div class="row g-3">{% for vacancy in vacancies %}<div class="col-md-6"><div class="panel h-100"><span class="small text-primary">{{ vacancy.sector }}</span><h2 class="h5 mt-2">{{ vacancy.job_title }}</h2><p class="mb-1">{{ vacancy.company_name }} · {{ vacancy.location }}</p><p class="small text-secondary">{{ vacancy.experience }} · {{ vacancy.openings }} opening(s)</p><p>{{ vacancy.description|truncatewords:30 }}</p></div></div>{% empty %}<p>No active vacancies.</p>{% endfor %}</div>{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "consultancy/base.html" %}
+{% block heading %}Training sessions{% endblock %}
+{% block content %}<div class="d-flex justify-content-end mb-3"><a class="btn btn-primary" href="{% url 'session_add' %}">+ Schedule session</a></div><div class="panel table-responsive"><table class="table"><thead><tr><th>Session</th><th>Course</th><th>Trainer</th><th>Starts</th><th>Status</th><th>Meeting</th></tr></thead><tbody>
+{% for session in sessions %}<tr><td>{{ session.title }}</td><td>{{ session.course }}</td><td>{{ session.trainer }}</td><td>{{ session.starts_at|date:"d M Y, H:i" }}</td><td>{{ session.status }}</td><td>{% if session.meeting_link %}<a href="{{ session.meeting_link }}" target="_blank" rel="noopener">Join</a>{% else %}—{% endif %}</td></tr>{% empty %}<tr><td colspan="6">No sessions scheduled.</td></tr>{% endfor %}
+</tbody></table></div>{% endblock %}

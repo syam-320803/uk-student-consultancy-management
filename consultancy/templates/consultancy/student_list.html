@@ -1,0 +1,8 @@
+{% extends "consultancy/base.html" %}
+{% block heading %}Students{% endblock %}
+{% block content %}
+<div class="d-flex flex-wrap justify-content-between gap-2 mb-3"><form method="get" class="d-flex gap-2"><input class="form-control" name="q" value="{{ query }}" placeholder="Search name, email or phone"><button class="btn btn-outline-primary">Search</button></form><a class="btn btn-primary" href="{% url 'student_add' %}">+ Add student</a></div>
+<div class="panel table-responsive"><table class="table align-middle"><thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Course</th><th>Trainer</th><th>Status</th></tr></thead><tbody>
+{% for student in students %}<tr><td>{{ student }}</td><td>{{ student.user.email }}</td><td>{{ student.phone }}</td><td>{{ student.course|default:"—" }}</td><td>{{ student.trainer|default:"—" }}</td><td><span class="status-pill">{{ student.status }}</span></td></tr>{% empty %}<tr><td colspan="6">No student records found.</td></tr>{% endfor %}
+</tbody></table></div>
+{% endblock %}

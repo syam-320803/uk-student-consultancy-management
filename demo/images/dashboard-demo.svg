@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#f3f6fb"/>
+<rect width="245" height="760" fill="#142d4e"/>
+<rect x="25" y="25" width="46" height="46" rx="12" fill="#2864dc"/>
+<path d="M35 58V42l13-8 13 8v16H51V47H45v11z" fill="white"/>
+<text x="85" y="45" fill="white" font-size="18" font-family="Arial" font-weight="bold">Consultancy</text>
+<text x="85" y="65" fill="#b8c8dc" font-size="12" font-family="Arial">Management Portal</text>
+<g fill="#d5e0ef" font-family="Arial" font-size="16">
+<text x="30" y="135">▦  Dashboard</text><text x="30" y="185">♙  Students</text><text x="30" y="235">♧  Trainers</text><text x="30" y="285">▤  Courses</text><text x="30" y="335">◷  Training sessions</text><text x="30" y="385">▣  Vacancies</text><text x="30" y="435">▦  Interviews</text>
+</g>
+<rect x="245" width="955" height="88" fill="white"/>
+<text x="285" y="35" fill="#778394" font-size="13" font-family="Arial">UK STUDENT CONSULTANCY</text>
+<text x="285" y="65" fill="#1c2b3a" font-size="24" font-family="Arial" font-weight="bold">Office overview</text>
+<text x="285" y="130" fill="#1c2b3a" font-size="20" font-family="Arial" font-weight="bold">Good day, Demo Admin</text>
+<text x="285" y="155" fill="#6b7785" font-size="13" font-family="Arial">Here is your consultancy activity at a glance.</text>
+<g font-family="Arial">
+<rect x="285" y="185" width="205" height="130" rx="14" fill="white" stroke="#e8edf4"/><text x="305" y="220" fill="#6b7785" font-size="14">Total students</text><text x="305" y="270" fill="#142d4e" font-size="38" font-weight="bold">450</text><text x="305" y="295" fill="#6b7785" font-size="12">All registered students</text>
+<rect x="510" y="185" width="205" height="130" rx="14" fill="white" stroke="#e8edf4"/><text x="530" y="220" fill="#6b7785" font-size="14">Active students</text><text x="530" y="270" fill="#142d4e" font-size="38" font-weight="bold">320</text><text x="530" y="295" fill="#6b7785" font-size="12">Currently in training</text>
+<rect x="735" y="185" width="205" height="130" rx="14" fill="white" stroke="#e8edf4"/><text x="755" y="220" fill="#6b7785" font-size="14">Open vacancies</text><text x="755" y="270" fill="#142d4e" font-size="38" font-weight="bold">75</text><text x="755" y="295" fill="#6b7785" font-size="12">Published opportunities</text>
+<rect x="960" y="185" width="205" height="130" rx="14" fill="white" stroke="#e8edf4"/><text x="980" y="220" fill="#6b7785" font-size="14">Interviews booked</text><text x="980" y="270" fill="#142d4e" font-size="38" font-weight="bold">24</text><text x="980" y="295" fill="#6b7785" font-size="12">Scheduled interviews</text>
+<rect x="285" y="340" width="880" height="350" rx="14" fill="white" stroke="#e8edf4"/>
+<text x="315" y="380" fill="#1c2b3a" font-size="18" font-weight="bold">Recent interview activity</text>
+<g fill="#778394" font-size="12"><text x="315" y="425">STUDENT</text><text x="560" y="425">VACANCY</text><text x="790" y="425">DATE &amp; TIME</text><text x="1010" y="425">STATUS</text></g>
+<g stroke="#edf0f5"><path d="M310 440H1140M310 500H1140M310 560H1140M310 620H1140"/></g>
+<g fill="#26384c" font-size="14"><text x="315" y="477">Jamie Patel</text><text x="560" y="477">Junior Data Analyst</text><text x="790" y="477">29 Dec 2026, 11:00</text><text x="1010" y="477">Scheduled</text><text x="315" y="537">Alex Morgan</text><text x="560" y="537">Cloud Support</text><text x="790" y="537">30 Dec 2026, 14:00</text><text x="1010" y="537">Selected</text><text x="315" y="597">Taylor Reed</text><text x="560" y="597">Python Developer</text><text x="790" y="597">02 Jan 2027, 10:30</text><text x="1010" y="597">On Hold</text></g>
+</g>
+<text x="285" y="730" fill="#6b7785" font-size="11" font-family="Arial">Illustrative UI mockup · Fictional sample data · Not a live application screenshot</text>
+</svg>

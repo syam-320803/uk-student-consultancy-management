@@ -1,0 +1,5 @@
+{% extends "consultancy/base.html" %}
+{% block heading %}Trainers{% endblock %}
+{% block content %}<div class="panel table-responsive"><table class="table"><thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Specialisation</th><th>Location</th><th>Status</th></tr></thead><tbody>
+{% for trainer in trainers %}<tr><td>{{ trainer }}</td><td>{{ trainer.user.email }}</td><td>{{ trainer.phone }}</td><td>{{ trainer.specialization }}</td><td>{{ trainer.location }}</td><td>{{ trainer.is_active|yesno:"Active,Inactive" }}</td></tr>{% empty %}<tr><td colspan="6">No trainers added yet.</td></tr>{% endfor %}
+</tbody></table></div>{% endblock %}

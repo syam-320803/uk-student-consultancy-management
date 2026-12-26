@@ -1,0 +1,10 @@
+flowchart TD
+    A[Student profile created] --> B[Course and trainer assigned]
+    B --> C[Vacancy identified]
+    C --> D[Profile submitted]
+    D --> E[Interview slot scheduled]
+    E --> F[Interview completed]
+    F --> G{Outcome}
+    G -->|Selected| H[Offer received / joined]
+    G -->|Rejected| I[Feedback and next opportunity]
+    G -->|On hold| J[Follow-up]

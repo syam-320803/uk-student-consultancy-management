@@ -1,0 +1,3 @@
+{% extends "consultancy/base.html" %}
+{% block heading %}Courses{% endblock %}
+{% block content %}<div class="row g-3">{% for course in courses %}<div class="col-md-6 col-xl-4"><div class="panel h-100"><span class="small text-primary">{{ course.sector }}</span><h2 class="h5 mt-2">{{ course.name }}</h2><p class="text-secondary small">{{ course.description|default:"Course information will be added by the administrator." }}</p><div class="small">Duration: {{ course.duration|default:"Not set" }}</div><div class="small">Trainer: {{ course.trainer|default:"Not assigned" }}</div></div></div>{% empty %}<p>No courses added yet.</p>{% endfor %}</div>{% endblock %}

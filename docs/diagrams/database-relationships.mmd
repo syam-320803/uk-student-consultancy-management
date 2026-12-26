@@ -1,0 +1,10 @@
+erDiagram
+    USER ||--o| STUDENT : profile
+    USER ||--o| TRAINER : profile
+    TRAINER ||--o{ COURSE : teaches
+    COURSE ||--o{ STUDENT : assigned
+    TRAINER ||--o{ STUDENT : supports
+    COURSE ||--o{ TRAINING_SESSION : schedules
+    TRAINER ||--o{ TRAINING_SESSION : delivers
+    STUDENT ||--o{ INTERVIEW_BOOKING : attends
+    VACANCY ||--o{ INTERVIEW_BOOKING : receives

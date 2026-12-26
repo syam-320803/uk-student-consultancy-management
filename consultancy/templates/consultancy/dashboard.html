@@ -1,0 +1,22 @@
+{% extends "consultancy/base.html" %}
+{% block title %}Dashboard · Consultancy Portal{% endblock %}
+{% block heading %}Office overview{% endblock %}
+{% block content %}
+<div class="welcome-row"><div><h2 class="h5 mb-1">Good day, {{ request.user.first_name|default:request.user.username }}</h2><p class="text-secondary mb-0">Here is your consultancy activity at a glance.</p></div><a class="btn btn-primary" href="{% url 'student_add' %}">+ Add student</a></div>
+<div class="row g-3 mt-2">
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Total students</span><strong>{{ total_students }}</strong><small>All registered students</small></div></div>
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Active students</span><strong>{{ active_students }}</strong><small>Currently in training</small></div></div>
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Trainers</span><strong>{{ total_trainers }}</strong><small>Active trainer profiles</small></div></div>
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Courses</span><strong>{{ total_courses }}</strong><small>Available courses</small></div></div>
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Open vacancies</span><strong>{{ open_vacancies }}</strong><small>Published opportunities</small></div></div>
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Interviews booked</span><strong>{{ upcoming_interviews }}</strong><small>Scheduled interviews</small></div></div>
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Selected</span><strong>{{ selected_count }}</strong><small>Selection outcomes</small></div></div>
+  <div class="col-6 col-xl-3"><div class="metric-card"><span>Rejected</span><strong>{{ rejected_count }}</strong><small>Rejection outcomes</small></div></div>
+</div>
+<div class="panel mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-3"><h2 class="h6 mb-0">Recent interview activity</h2><a href="{% url 'interview_list' %}">View all</a></div>
+  <div class="table-responsive"><table class="table align-middle"><thead><tr><th>Student</th><th>Vacancy</th><th>Date & time</th><th>Status</th></tr></thead><tbody>
+  {% for item in recent_interviews %}<tr><td>{{ item.student }}</td><td>{{ item.vacancy.job_title }}</td><td>{{ item.interview_at|date:"d M Y, H:i" }}</td><td><span class="status-pill">{{ item.status }}</span></td></tr>{% empty %}<tr><td colspan="4" class="text-secondary">No interview records yet. Add a demo record or book an interview.</td></tr>{% endfor %}
+  </tbody></table></div>
+</div>
+{% endblock %}

@@ -1,0 +1,5 @@
+{% extends "consultancy/base.html" %}
+{% block heading %}Interview bookings{% endblock %}
+{% block content %}<div class="d-flex justify-content-end mb-3"><a class="btn btn-primary" href="{% url 'interview_add' %}">+ Book interview</a></div><div class="panel table-responsive"><table class="table"><thead><tr><th>Student</th><th>Company / role</th><th>Date & time</th><th>Coordinator</th><th>Status</th><th>Meeting</th></tr></thead><tbody>
+{% for item in interviews %}<tr><td>{{ item.student }}</td><td>{{ item.vacancy.company_name }}<br><small>{{ item.vacancy.job_title }}</small></td><td>{{ item.interview_at|date:"d M Y, H:i" }}</td><td>{{ item.coordinator }}</td><td><span class="status-pill">{{ item.status }}</span></td><td>{% if item.meeting_link %}<a href="{{ item.meeting_link }}" target="_blank" rel="noopener">Open link</a>{% else %}—{% endif %}</td></tr>{% empty %}<tr><td colspan="6">No interview bookings.</td></tr>{% endfor %}
+</tbody></table></div>{% endblock %}

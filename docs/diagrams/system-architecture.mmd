@@ -1,0 +1,8 @@
+flowchart LR
+    U[Admin / HR / Trainer / Student] --> B[Browser: HTML CSS JavaScript]
+    B --> URL[Django URL Router]
+    URL --> V[Django Views]
+    V --> M[Django Models / ORM]
+    M --> DB[(SQLite / MySQL)]
+    V --> T[Django Templates]
+    T --> B
